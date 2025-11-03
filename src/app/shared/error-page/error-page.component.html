@@ -1,0 +1,31 @@
+<div class="shell" role="main" aria-labelledby="err-title">
+      <section class="card">
+        <div class="badge" aria-hidden="true">404</div>
+
+        <h1 id="err-title">Página no encontrada</h1>
+        <p class="subtitle">
+          La ruta que intentaste abrir no existe o cambió. ¿A dónde quieres ir?
+        </p>
+
+        <nav class="hero-cta" aria-label="Acciones principales">
+          <a class="tile" routerLink="/auth/login">
+            <img src="/assets/heroes/dc-superman.jpg" alt="Superman" />
+            <span class="label">ir a login</span>
+          </a>
+          <a class="tile" routerLink="/auth/registro">
+            <img src="/assets/heroes/dc-flash.jpg" alt="Flash" />
+            <span class="label">ir a registro</span>
+          </a>
+          <a class="tile" routerLink="/heroes/listado">
+            <img src="/assets/heroes/dc-green.jpg" alt="Linterna Verde" />
+            <span class="label">ir listado</span>
+          </a>
+        </nav>
+
+        <div class="links">
+          <a routerLink="/">Ir al inicio</a><span>•</span>
+          <a routerLink="/heroes">Héroes</a><span>•</span>
+          <a routerLink="/auth">Autenticación</a>
+        </div>
+      </section>
+</div>
